@@ -1,0 +1,12 @@
+{
+  "name": "ai-live-code-editor",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI-powered live code editor with a server-side Groq API proxy",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
